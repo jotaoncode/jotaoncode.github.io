@@ -2,7 +2,7 @@
 title: Jota on Code
 email: garcia_juan_j@yahoo.com.ar
 description: > # this means to ignore newlines until "baseurl:"
-    Thanks for visiting, I am an Information Systems Engineer that loves to learn new technologies, open minded, gratefull and humble I would like to help making internet a better place.
+    Thanks for visiting, I am an Information Systems Engineer that loves to learn new technologies, open minded, grateful and humble, I would like to help making internet a better place.
 
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://jotaoncode.github.io/" # the base hostname & protocol for your site
@@ -13,6 +13,13 @@ github:  "https://github.com/jotaoncode"
 thingiverse: "https://www.thingiverse.com/Jota_1985/designs"
 youtubechannel: "https://www.youtube.com/channel/UC3w8F2SQIkBg2UrwUkhx7pw"
 production: false
+
+# Files kept in the repository but not published
+exclude:
+  - cv
+  - README.md
+  - package.json
+  - CLAUDE.md
 
 # Permalinks
 permalink: /blog/:categories/:year/:month/:day/:title/

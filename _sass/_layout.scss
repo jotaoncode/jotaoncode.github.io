@@ -598,3 +598,71 @@ section.row {
   width: 50%;
   margin-left: 25%;
 }
+
+/* Resume */
+.resume {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1em;
+}
+.resume-header h1 {
+  font-size: 2.4em;
+  margin: 0.5em 0 0.2em;
+}
+.resume-role {
+  font-size: 1.2em;
+  margin: 0;
+}
+.resume-contact a,
+.resume-contact span {
+  display: inline-block;
+  margin-right: 1.2em;
+}
+.resume-section h3 {
+  font-size: 1.6em;
+  border-bottom: 1px solid #B6B6B6;
+  padding-bottom: 0.2em;
+  margin-top: 1.5em;
+}
+.resume-section ul li {
+  list-style-type: disc;
+  margin-left: 1.5em;
+}
+.resume-job {
+  margin-bottom: 1.5em;
+}
+.resume-job-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.resume-job-header h4 {
+  font-size: 1.2em;
+  font-weight: 600;
+  margin: 0.5em 0 0.2em;
+}
+.resume-job-header h4 span {
+  font-weight: 400;
+}
+.resume-dates {
+  color: #727272;
+  font-size: 0.9em;
+}
+.resume-tech {
+  color: #727272;
+  font-size: 0.9em;
+  font-style: italic;
+}
+.resume-skills dt {
+  font-weight: 600;
+  margin-top: 0.6em;
+}
+.resume-skills dd {
+  margin-left: 0;
+}
+@media print {
+  .site-header, .site-footer, .header-post-links .link-navigation {
+    display: none;
+  }
+}

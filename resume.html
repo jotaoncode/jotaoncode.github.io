@@ -1,0 +1,261 @@
+---
+layout: default-no-ad
+title: Jota On Code Resume
+description: Resume of Juan José García, Senior Software Engineer in Hamburg, Germany. Distributed systems, Go, Node.js, Kubernetes and cloud infrastructure.
+permalink: /resume/
+---
+<div class="page-content resume" itemscope itemtype="http://schema.org/Person">
+  <h2 class="primary-text-color title-content divider-color">
+    <div class="header-post-links">
+      <a href="{{ site.url }}" class="left link-navigation"><i class="fa fa-chevron-left"></i> Home</a>
+      <div class="header-post-title">
+        <span class="title-text">Resume</span>
+      </div>
+    </div>
+  </h2>
+
+  <header class="resume-header">
+    <h1 itemprop="name">Juan José García</h1>
+    <p class="resume-role" itemprop="jobTitle">Senior Software Engineer · Distributed systems, backend and cloud infrastructure</p>
+    <p class="resume-contact secondary-text-color">
+      <span itemprop="address"><i class="fa fa-map-marker"></i> Hamburg, Germany</span>
+      <a href="mailto:{{ site.email }}" itemprop="email"><i class="fa fa-envelope"></i> {{ site.email }}</a>
+      <a href="{{ site.github }}" target="_blank"><i class="fa fa-github"></i> GitHub</a>
+      <a href="{{ site.linkedin }}" target="_blank"><i class="fa fa-linkedin"></i> LinkedIn</a>
+    </p>
+  </header>
+
+  <section class="resume-section">
+    <h3>Summary</h3>
+    <p>
+      I have been writing software professionally since 2008, across Industrial IoT, e-commerce, advertising technology, travel, insurance and media. Most of my work in recent years has been on backend services and the infrastructure they run on: Go and Node.js/TypeScript services, Kubernetes, message streaming and the observability needed to run them in production.
+    </p>
+    <p>
+      I have moved monoliths to services, rewritten Node.js services in Go and Scala when they hit their limits, and built data pipelines that process millions of records. I like owning a system end to end, from the design to deploying it and fixing it when it breaks, and I have mentored developers along the way.
+    </p>
+    <p>
+      I am a humble and grateful engineer, and that is how I work. Most of what I know I learnt from colleagues, mentors and other people's code, so I keep learning from everyone around me and give back by mentoring and by sharing what I learn on this site.
+    </p>
+  </section>
+
+  <section class="resume-section">
+    <h3>Experience</h3>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>Software Engineer, Industrial IoT · <span>Cybus</span></h4>
+        <span class="resume-dates">May 2024 – Present · Hamburg, Germany</span>
+      </div>
+      <p>
+        Cybus connects factory machines to the cloud. I build and run the services that take in and process machine data for industrial customers such as Volkswagen, Porsche, Miele and Varta. New customers brought much larger data volumes, and I took part in reworking the platform's architecture to handle them.
+      </p>
+      <ul>
+        <li>Build backend services in Go and Node.js on PostgreSQL, deployed on Kubernetes.</li>
+        <li>Moved critical services from Node.js to Go for throughput and easier long-term maintenance.</li>
+        <li>Work with NATS for streaming and communication between services.</li>
+        <li>Built services that handle millions of machine-generated records.</li>
+        <li>Deploy, size and troubleshoot services in production Kubernetes clusters.</li>
+        <li>Set up and maintain monitoring with Prometheus and Grafana.</li>
+        <li>Build frontend features with React, Redux Toolkit and Storybook, and design APIs with OpenAPI.</li>
+      </ul>
+      <p class="resume-tech">Go, Node.js, TypeScript, React, Redux, PostgreSQL, Kubernetes, Docker, NATS, Jenkins, Prometheus, Grafana, OpenAPI, Storybook</p>
+    </article>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>Software Engineer · <span>Smartly</span></h4>
+        <span class="resume-dates">October 2021 – June 2023</span>
+      </div>
+      <p>
+        Smartly runs advertising campaigns for large brands across many platforms, countries and languages. The platform manages petabytes of advertising assets.
+      </p>
+      <ul>
+        <li>Built and maintained backend services in Node.js, NestJS and TypeScript, including new services for campaign and asset management.</li>
+        <li>Sped up asset handling by finding and removing unnecessary processing loops.</li>
+        <li>Wrote complex asynchronous flows with RxJS and immutable data structures.</li>
+        <li>Worked with Amazon Redshift for large-scale data.</li>
+        <li>Built React interfaces for managing assets, inside a microfrontend architecture, with shared components in Storybook.</li>
+        <li>Packaged services with Docker multi-stage builds and ran them on Kubernetes, monitored with Prometheus and Grafana.</li>
+      </ul>
+      <p class="resume-tech">Node.js, NestJS, TypeScript, React, Redux, RxJS, Immutable.js, TypeORM, Redshift, Kubernetes, Docker, Prometheus, Grafana, OpenAPI, Storybook</p>
+    </article>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>Software Developer · <span>Rebelle</span></h4>
+        <span class="resume-dates">October 2018 – October 2021 · Hamburg, Germany</span>
+      </div>
+      <p>
+        Rebelle is an online marketplace for second-hand luxury fashion. I worked mainly on payments: I led a new payment architecture that replaced parts of the Ruby on Rails monolith with Node.js services.
+      </p>
+      <ul>
+        <li>Designed and built the payment services in Node.js, NestJS and TypeScript, and moved critical functionality out of the monolith.</li>
+        <li>Modelled each payment as a stream of RxJS steps, to keep control over the asynchronous operations and make every step traceable.</li>
+        <li>Made sure payments stayed consistent and atomic, and that every operation could be traced back, while handling customer and payment data under European payment and security rules.</li>
+        <li>The checkout improvements contributed to an increase in sales of about 5%.</li>
+        <li>Ran the services on Kubernetes on Google Cloud, with Istio for traffic management and monitoring, and scaled them with GCP load balancing for sales peaks.</li>
+        <li>Built React and Next.js features with server-side rendering.</li>
+        <li>Took over the backend architecture and the technical operation of the platform while the CTO was away.</li>
+      </ul>
+      <p class="resume-tech">Node.js, NestJS, TypeScript, React, Redux, Next.js, RxJS, MySQL, MongoDB, Docker, Kubernetes, Google Cloud, Istio, Varnish</p>
+    </article>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>Full Stack Developer · <span>Dreamlines</span></h4>
+        <span class="resume-dates">August 2016 – October 2018 · Hamburg, Germany</span>
+      </div>
+      <p>
+        Dreamlines is a cruise search and booking platform. I started on the frontend and moved to the backend data pipelines, which processed about 14 million cruise price and sailing records.
+      </p>
+      <ul>
+        <li>Built the cruise search and booking frontend in React, with server-side rendering for SEO pages and A/B tests in Optimizely.</li>
+        <li>Wrote the Node.js ETL pipelines for prices and sailings, handling streaming and backpressure.</li>
+        <li>Helped move the critical pipelines from Node.js to Scala and Akka (actors, streams, persistent actors), using actor supervision for recovery.</li>
+        <li>Cut the main ETL run from a full night to a few hours.</li>
+        <li>Worked with RabbitMQ, CrateDB and MemSQL on DC/OS (Mesosphere).</li>
+      </ul>
+      <p class="resume-tech">Scala, Akka, Node.js, React, Highland.js, RabbitMQ, CrateDB, MemSQL, DC/OS</p>
+    </article>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>Full Stack Developer Mentor · <span>Thinkful</span></h4>
+        <span class="resume-dates">August 2016 – January 2020 · Remote, part time</span>
+      </div>
+      <p>
+        Alongside my full-time jobs, I mentored students in an intensive full stack web development program.
+      </p>
+      <ul>
+        <li>Taught Node.js, Express, React and Socket.IO through one-to-one sessions, code reviews and debugging.</li>
+        <li>Helped students prepare for their first developer jobs. Several of them now work as software engineers.</li>
+      </ul>
+    </article>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>Frontend Engineer · <span>Belatrix</span></h4>
+        <span class="resume-dates">February 2015 – August 2016 · Buenos Aires, Argentina</span>
+      </div>
+      <p>
+        Built web applications for AOL with teams in Argentina, Peru and the United States.
+      </p>
+      <ul>
+        <li>Built features for large single-page applications in AngularJS, with Node.js and .NET backends.</li>
+        <li>Wrote automated, functional and end to end tests.</li>
+      </ul>
+      <p class="resume-tech">JavaScript, AngularJS, Node.js, .NET</p>
+    </article>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>Web Application Developer and Team Lead · <span>Etermax</span></h4>
+        <span class="resume-dates">January 2014 – February 2015 · Buenos Aires, Argentina</span>
+      </div>
+      <p>
+        Etermax makes mobile games such as Trivia Crack, Aworded and Bingo Crack. I worked on the web applications around them.
+      </p>
+      <ul>
+        <li>Built internal and customer-facing tools: Help Center, Translation Factory, Trends, Access and Support.</li>
+        <li>Built the Trivia Crack TV duel challenge for the TV show <em>Susana Giménez</em>, with real-time updates over Socket.IO.</li>
+        <li>Led the Trivia Crack Kingdoms Factory project as team lead and architect for two developers and a designer: defined the architecture, planned the milestones and tracked the critical path.</li>
+      </ul>
+      <p class="resume-tech">Node.js, JavaScript, Socket.IO, Backbone.js, Marionette.js</p>
+    </article>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>System Analyst and Developer · <span>Inworx</span></h4>
+        <span class="resume-dates">February 2012 – January 2014 · Buenos Aires, Argentina</span>
+      </div>
+      <ul>
+        <li>Built insurance management systems for local and international brokers in C# and .NET MVC.</li>
+        <li>Implemented the business rules for insurance and commission calculations, and the relationships between insurance companies and risks.</li>
+        <li>Worked on a centralized role-based access control system.</li>
+      </ul>
+    </article>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>System Analyst and Support Developer · <span>Baufest</span></h4>
+        <span class="resume-dates">January 2011 – February 2012 · Buenos Aires, Argentina</span>
+      </div>
+      <ul>
+        <li>Maintained and extended systems for the newspaper La Nación: the Notables platform, commercial management, the Club La Nación benefits platform and commission reports.</li>
+        <li>Built a web application to manage commercial rates, and optimized SQL Server queries and reports.</li>
+      </ul>
+    </article>
+
+    <article class="resume-job">
+      <div class="resume-job-header">
+        <h4>System Analyst and Support Developer · <span>Cognizant</span></h4>
+        <span class="resume-dates">August 2008 – January 2011 · Buenos Aires, Argentina</span>
+      </div>
+      <ul>
+        <li>My first job in software, after a six-month training program. Maintained and extended the ACE Insurance platform in .NET, fixed production issues and built Crystal Reports.</li>
+        <li>Used AJAX and jQuery to remove full page reloads from the web application.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="resume-section">
+    <h3>Working with AI</h3>
+    <p>
+      I use AI coding agents in my day-to-day work, and I treat them as a way to learn and move faster, not as a replacement for knowing what the code does. What I have learnt so far:
+    </p>
+    <ul>
+      <li><strong>Agents:</strong> I give an agent a clear, narrow task and the context it needs: the goal, the files that matter and what I already ruled out. For independent pieces of work I run several in parallel and compare what they bring back. When an agent explores an area of the code I don't know, I read what it found until I understand it myself.</li>
+      <li><strong>Skills:</strong> I write down the way I want recurring work done, like reviews, releases or the conventions of a project, as reusable skills, so the agent follows my standards instead of guessing them each time.</li>
+      <li><strong>Harnesses:</strong> the environment around the agent decides how far I can trust it: tests, linters, CI, type checks and permission rules on what it may run or change. The stronger the checks, the more I can delegate.</li>
+      <li><strong>Accountability:</strong> every change goes out under my name, so I review every diff, run the tests and only merge what I can explain and defend. AI makes me faster; the responsibility for what ships stays with me.</li>
+    </ul>
+    <p>
+      I put this into practice in <a href="{{ site.url }}">Rebooted with AI</a>, where I took projects I wrote more than ten years ago (a PhaserJS game, a trends dashboard and an animated personal site) and improved them with AI. In a few hours I got results that would have taken me weeks on my own, and I reviewed every change.
+    </p>
+  </section>
+
+  <section class="resume-section">
+    <h3>Skills</h3>
+    <dl class="resume-skills">
+      <dt>Languages</dt>
+      <dd>Go, TypeScript, JavaScript, Scala, Java, C#, SQL</dd>
+      <dt>Backend</dt>
+      <dd>Node.js, NestJS, Express, Gin, GORM, Akka, RxJS, REST, GraphQL, OpenAPI, microservices, event-driven architecture, streaming and backpressure</dd>
+      <dt>Frontend</dt>
+      <dd>React, Redux, Next.js, server-side rendering, microfrontends, Storybook, AngularJS, Backbone and Marionette</dd>
+      <dt>Data</dt>
+      <dd>PostgreSQL, MySQL, MongoDB, DynamoDB, Amazon Redshift, MemSQL, CrateDB, SQL Server</dd>
+      <dt>Cloud and infrastructure</dt>
+      <dd>Kubernetes, Docker, AWS (Lambda, DynamoDB, CDK, CloudFormation), Google Cloud, Terraform, Istio, Skaffold</dd>
+      <dt>Messaging and observability</dt>
+      <dd>NATS, RabbitMQ, Prometheus, Grafana</dd>
+      <dt>CI/CD</dt>
+      <dd>Git, GitHub, Jenkins, Bamboo, Travis CI</dd>
+      <dt>AI-assisted development</dt>
+      <dd>Coding agents, skills, harnesses (tests, CI, permissions) and code review of AI-generated changes</dd>
+    </dl>
+  </section>
+
+  <section class="resume-section">
+    <h3>Certifications</h3>
+    <ul>
+      <li>Certified Kubernetes Administrator (CKA), The Linux Foundation · 2021, renewed 2024</li>
+      <li>Certified Kubernetes Application Developer (CKAD), The Linux Foundation · 2021, renewed 2024</li>
+      <li>Certified Kubernetes Security Specialist (CKS), The Linux Foundation · 2021</li>
+      <li>Linux Foundation Kubernetes courses LFD258, LFD259 and LFD260 · 2020 – 2021</li>
+    </ul>
+  </section>
+
+  <section class="resume-section">
+    <h3>Education</h3>
+    <ul>
+      <li>Engineer's Degree in Information Systems, Universidad Tecnológica Nacional (UTN), Buenos Aires · 2008 – 2015</li>
+      <li>Front-End Web Developer Nanodegree, Udacity · 2015</li>
+    </ul>
+  </section>
+
+  <section class="resume-section">
+    <h3>Languages</h3>
+    <p>Spanish (native), English (professional), German (B1/B2)</p>
+  </section>
+</div>
