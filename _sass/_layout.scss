@@ -555,6 +555,47 @@ li.L1,li.L3,li.L5,li.L7,li.L9 { }
 .site-description {
   padding: 1%;
 }
+.site-intro {
+  padding: 2em 0 1em;
+}
+.site-intro-lead {
+  font-size: 1.5em;
+  font-weight: 300;
+  line-height: 1.4;
+  margin: 0 0 0.3em;
+}
+.site-intro-aside {
+  font-size: 1.1em;
+  margin: 0 0 1.2em;
+}
+.site-intro-tiles {
+  display: flex;
+  flex-wrap: wrap;
+}
+.site-intro-tiles > .col {
+  display: flex;
+  margin-bottom: 1em;
+}
+.site-intro-tile {
+  display: block;
+  width: 100%;
+  padding: 1em 1.2em;
+  background-color: #eceff1;
+  border-left: 4px solid #29b6f6;
+  border-radius: 2px;
+  color: inherit;
+  transition: box-shadow 0.2s ease;
+}
+.site-intro-tile:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.site-intro-tile .fa {
+  font-size: 1.6em;
+  color: #29b6f6;
+}
+.site-intro-tile p {
+  margin: 0.5em 0 0;
+}
 
 .link-navigation {
   font-size: 15px;
