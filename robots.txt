@@ -1,1 +1,1 @@
-Sitemap: http://jotaoncode.com/sitemap.xml
+Sitemap: https://jotaoncode.github.io/sitemap.xml

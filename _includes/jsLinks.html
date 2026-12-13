@@ -2,6 +2,40 @@
   <script type="text/javascript" src="/js/jquery.min.js"></script>
   <script type="text/javascript" src="/js/materialize.js"></script>
   <script>
+    // Show an ad's close button only when AdSense actually filled the slot;
+    // collapse the whole ad area when it is unfilled or never loads.
+    function handleAdSlots() {
+      $('.ad-close').each(function () {
+        var close = $(this);
+        var container = $('#' + close.data('target'));
+        var ins = container.find('ins.adsbygoogle')[0];
+        if (!ins) {
+          container.css('display', 'none');
+          return;
+        }
+        function check() {
+          var status = ins.getAttribute('data-ad-status');
+          if (status === 'filled') {
+            container.css('display', '');
+            close.css('display', 'inline-block');
+            return true;
+          }
+          if (status === 'unfilled') {
+            container.css('display', 'none');
+            return true;
+          }
+          return false;
+        }
+        if (check()) return;
+        var observer = new MutationObserver(function () {
+          if (check()) observer.disconnect();
+        });
+        observer.observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] });
+        setTimeout(function () {
+          if (!ins.getAttribute('data-ad-status')) container.css('display', 'none');
+        }, 5000);
+      });
+    }
     function removeAdListener() {
       $('.ad-close').click(function (ev) {
         var target = $(ev.currentTarget).data('target');
@@ -29,6 +63,7 @@
       $('.collapsible').collapsible({
         accordion: false
       });
+      handleAdSlots();
       removeAdListener();
       changeChevronUpDown();
     });

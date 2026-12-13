@@ -1,0 +1,88 @@
+---
+layout: post
+category: rebooted
+title: Jota On Code Rebooted Space War
+headline: Rebooted Space War
+github: https://github.com/jotaoncode/space-war
+external: "#"
+description: Space War was my first game with PhaserJS, made to learn about game engines and collisions. More than ten years later I improved it with AI, adding waves, kamikazes, enemy fire, lives, power ups and more in just a couple of hours.
+---
+<h2 class="primary-text-color title-content divider-color" itemprop="headline">
+  <div class="header-post-links">
+    <a href="{{ site.url }}" class="left link-navigation"><i class="fa fa-chevron-left"></i> Home</a>
+    <div class="header-post-title">
+      <span class="title-text">
+        Rebooted Space War
+      </span>
+    </div>
+</h2>
+<div class="content-container" itemprop="articleBody">
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      The original
+    </h4>
+    <p>
+      Space War was my very first game. I wrote it back in 2016 (you can still read the <a href="{{ "blog/framework/2016/03/09/spacewar/" | prepend: site.url }}">original post</a>), and the goal was never the game itself: I wanted to learn how video game engines work, using <a href="https://phaser.io/" target="_blank">PhaserJS</a>. In particular I wanted to understand the collision of elements: bullets hitting enemies, enemies hitting the player, and how the physics engine checks all of this frame after frame.
+    </p>
+    <p>
+      The art of the game was created by me: the player's ship, the enemies and the art around them. The only exceptions are the explosion and the laser fire, which I took from the PhaserJS examples.
+    </p>
+  </section>
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      Why it stayed small
+    </h4>
+    <p>
+      Once I understood the engine and the collisions, I stopped. Waves, difficulty, lives, power ups... all of that is about the game dynamics, and it would not have added much to what I wanted to learn at the time. So the game stayed as a learning exercise: a few enemies, one kind of shot, and a few bugs.
+    </p>
+  </section>
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      The reboot with AI
+    </h4>
+    <p>
+      More than ten years later I took the same code and improved it working together with AI. These are the new features:
+    </p>
+    <ul>
+      <li><strong>Waves with incremental difficulty:</strong> ten waves, each one faster than the previous one, with enemies that also move sideways in the later ones.</li>
+      <li><strong>Kamikaze ships:</strong> red enemies that dive down and throw themselves at you.</li>
+      <li><strong>Ships that fire at me:</strong> yellow enemies that shoot back, with single, double, triple and spiral shots.</li>
+      <li><strong>Lives for the player:</strong> three lives, and losing one restarts the current wave.</li>
+      <li><strong>Restart of the game:</strong> press <kbd>R</kbd> when the game ends to play again.</li>
+      <li><strong>Drops of different shooting types:</strong> destroyed enemies sometimes leave a package that changes your shot.</li>
+      <li><strong>Enemies out of control:</strong> a special shot makes an enemy lose control and spin into another ship, destroying both.</li>
+      <li><strong>Header with the player's status:</strong> lives, level, wave and enemies destroyed, plus the controls.</li>
+      <li><strong>Bug fixes</strong> from the original version.</li>
+    </ul>
+    <p>
+      Controls: <kbd>← ↑ ↓ →</kbd> to move, <kbd>Space</kbd> to fire, <kbd>Shift</kbd> to dodge, <kbd>R</kbd> to restart and <kbd>F</kbd> for full screen.
+    </p>
+  </section>
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      Before and after
+    </h4>
+    <p>
+      You can compare both versions in the repository:
+    </p>
+    <ul>
+      <li>Original version: <a href="https://github.com/jotaoncode/space-war/tree/4e5bafe556bc4726527047b1b31609df316a6f70" target="_blank">4e5bafe</a></li>
+      <li>Improved with AI: <a href="https://github.com/jotaoncode/space-war/tree/4d6ddf72141367422f7c3cfdeb506ae3e6abe4be" target="_blank">4d6ddf7</a></li>
+      <li>All the changes: <a href="https://github.com/jotaoncode/space-war/compare/4e5bafe556bc4726527047b1b31609df316a6f70...4d6ddf72141367422f7c3cfdeb506ae3e6abe4be" target="_blank">compare 4e5bafe...4d6ddf7</a></li>
+    </ul>
+    <p>
+      To play it locally, clone the <a href="https://github.com/jotaoncode/space-war" target="_blank">repository</a>, run <code>npm install</code> and <code>node index.js</code>, and open <code>http://localhost:3000</code>.
+    </p>
+  </section>
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      Conclusion
+    </h4>
+    <p>
+      With just a couple of hours of work with AI, Space War went from a learning exercise to something much closer to a demo game. In my case, implementing all of this by hand would have taken me at least a couple of weeks.
+    </p>
+    <p>
+      The interesting part is the split: back then the value for me was learning the engine and the collisions, and that I did myself. The game dynamics that did not add to my learning are exactly the kind of work where AI saved me the most time.
+    </p>
+  </section>
+</div>

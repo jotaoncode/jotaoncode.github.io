@@ -1,0 +1,81 @@
+---
+layout: post
+category: rebooted
+title: Jota On Code Rebooted Animated Me
+headline: Rebooted Animated Me
+github: https://github.com/jotaoncode/animated-me
+external: "#"
+description: Animated Me is an animated personal site built around scenes and actors, orchestrated with Q promises and CSS transitions. I used it to find out how well AI understands an unusual architecture, and it did not miss the mark.
+---
+<h2 class="primary-text-color title-content divider-color" itemprop="headline">
+  <div class="header-post-links">
+    <a href="{{ site.url }}" class="left link-navigation"><i class="fa fa-chevron-left"></i> Home</a>
+    <div class="header-post-title">
+      <span class="title-text">
+        Rebooted Animated Me
+      </span>
+    </div>
+</h2>
+<div class="content-container" itemprop="articleBody">
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      The original
+    </h4>
+    <p>
+      Animated Me is an animated personal site I built back in 2015 (you can still read the <a href="{{ "blog/other/2015/11/12/animated-me/" | prepend: site.url }}">original post</a>). It is built around <strong>scenes</strong> and <strong>actors</strong>: a wizard hat drops a wand, the wand writes a welcome, sends a magic blast that creates a presentation card, and so on. Each actor knows only its own animations, and each scene orchestrates its actors with <strong>Q promises</strong> and <strong>CSS transitions</strong>, so a scene reads like a book.
+    </p>
+    <p>
+      Organizing those animations and getting them to run smoothly was a great achievement in those days. To do so, some of the calculations are done before anything else loads (positions and sizes of the elements are precalculated), and the work around the <strong>critical rendering path</strong> is very important: the page has to show and start animating without blocking on resources it does not need yet.
+    </p>
+  </section>
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      Why reboot it with AI
+    </h4>
+    <p>
+      This time the goal was not only to improve the site. I wanted to get a grasp of how much AI would understand of an architecture like this one: not a common framework, but my own way of organizing scenes, actors and promises, where timing and the order of the calculations matter.
+    </p>
+  </section>
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      What AI changed
+    </h4>
+    <p>
+      AI did not miss the mark. It applied the changes for each of the requirements I proposed while respecting the scenes and actors, instead of working around them:
+    </p>
+    <ul>
+      <li><strong>Moved the sections around:</strong> Labs now comes before Education, with new lab cards (Medilo and my YouTube channel) conjured by the wand one after the other, and new skills (Go, Docker, Kubernetes, Helm and Argo).</li>
+      <li><strong>Improved the speed of execution:</strong> one speed setting controls every animation, twice as fast by default, and it can be changed from the URL (<code>?speed=1.5</code>) without restarting. The browser libraries are bundled and minified into a single file.</li>
+      <li><strong>Fixed bugs:</strong> for example the wand is now measured at runtime and aligned with the hat, so it stays hidden behind it when it appears and disappears, also on phones.</li>
+      <li><strong>Updated packages:</strong> a small Node server that only serves the files the page needs, and Playwright browser tests and Node tests with coverage instead of Karma and SauceLabs, covering the actors, their Q promises and every scene playing in order.</li>
+      <li><strong>Contact icons up to date:</strong> X instead of Twitter, and Facebook removed.</li>
+    </ul>
+    <p>
+      To run it locally:
+    </p>
+{% highlight bash %}
+git clone https://github.com/jotaoncode/animated-me.git
+cd animated-me
+npm install
+npm start   # http://localhost:8080
+{% endhighlight %}
+  </section>
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      Before and after
+    </h4>
+    <ul>
+      <li>Original version (2015): <a href="https://github.com/jotaoncode/animated-me/tree/c6193d1" target="_blank">c6193d1</a></li>
+      <li>Improved with AI: <a href="https://github.com/jotaoncode/animated-me/tree/66f3728" target="_blank">66f3728</a></li>
+      <li>All the changes: <a href="https://github.com/jotaoncode/animated-me/compare/c6193d1...66f3728" target="_blank">compare c6193d1...66f3728</a></li>
+    </ul>
+  </section>
+  <section itemprop="articleSection">
+    <h4 itemprop="headline">
+      Conclusion
+    </h4>
+    <p>
+      I expected AI to struggle with an architecture of my own, where the precalculations and the critical rendering path decide whether the animation is smooth or not. It did not: it understood the scenes and actors, kept their promises in order, and every change fit the way the site was designed.
+    </p>
+  </section>
+</div>

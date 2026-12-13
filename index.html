@@ -9,7 +9,66 @@ layout: default-no-ad
   Creation and design for IoT in: <a itemprop="url" href="{{ site.thingiverse}}" target="_blank">Thingiverse</a>
   <br>
   My Youtube channel with all my experiments: <a itemprop="url" href="{{ site.youtubechannel }}" target="_blank">Hands on with Jotaoncode</a>
+  <br>
+  Rebooted with AI is where I bring software I wrote when I was starting out back to life, improved with AI.
 </p>
+<div class="row">
+  <div class="col s12">
+    <h3 class="primary-text-color title-content divider-color">
+      Rebooted with AI
+    </h3>
+    <p class="section-subtitle secondary-text-color">
+      Old projects from my early days, revisited and improved with AI.
+    </p>
+    {% if site.categories.rebooted and site.categories.rebooted.size > 0 %}
+    <ul class="collapsible" data-collapsible="expandable">
+      {% for post in site.categories.rebooted %}
+      <li>
+        <div class="collapsible-header open-container" itemscope itemtype="http://schema.org/Article">
+          <small itemprop="headline center">
+            {{ post.headline }}
+          </small>
+          <div class="primary-text-color btn-link-header right">
+            <a class="fa fa-chevron-down"></a>
+          </div>
+        </div>
+        <div class="collapsible-body blue-grey lighten-5">
+          <small class="date-new primary-text-color right" itemprop="datePublished" content="{{ post.date | date: "%Y-%m-%d" }}">
+          {{ post.date | date: "%b %-d, %Y" }}
+          </small>
+          <p class="primary-text-color post-description" itemprop="description">
+            {{ post.description }}
+          </p>
+          <p class="project-link-index">
+            <a href="{{ post.url }}" class="stop-propagation" itemprop="url">
+              <i class="fa fa-book"></i> Read
+            </a>
+          </p>
+          {% if post.github and post.github != "#" %}
+          <p class="project-link-index">
+            <a href="{{ post.github }}" class="stop-propagation" target="_blank">
+              <i class="fa fa-github"></i> Code
+            </a>
+          </p>
+          {% endif %}
+          {% if post.external and post.external != "#" %}
+          <p class="project-link-index">
+            <a href="{{ post.external }}" class="stop-propagation" target="_blank">
+              <i class="fa fa-external-link"></i> Demo
+            </a>
+          </p>
+          {% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="section-empty secondary-text-color">
+      <i class="fa fa-wrench"></i> The first projects are being rebooted. Coming soon.
+    </p>
+    {% endif %}
+  </div>
+</div>
 <div class="row">
   <div class="col l6 m12 s12">
     <h3 class="primary-text-color title-content divider-color">
@@ -135,11 +194,13 @@ layout: default-no-ad
               <i class="fa fa-book"></i> Read
             </a>
           </p>
+          {% if post.external and post.external != "#" %}
           <p class="project-link-index">
             <a href="{{ post.external }}" class="stop-propagation" target="_blank">
               <i class="fa fa-external-link"></i> Demo
             </a>
           </p>
+          {% endif %}
         </div>
       </li>
       {% endfor %}

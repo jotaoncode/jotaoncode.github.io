@@ -2,7 +2,7 @@
 
 This is the repository for jota on code blog site.
 
-www.jotaoncode.com
+https://jotaoncode.github.io/
 
 In order to contribute place a pull request please.
 
